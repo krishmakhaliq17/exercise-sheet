@@ -1,0 +1,203 @@
+score = 5
+temperature = 19
+if score > 4 and temperature > 17:
+    print("Condition met: score over 4 and temperature over 17")
+
+
+score = 45
+temperature = 39
+if score > 45 or temperature > 39 :
+    print("condition met: score over 45 and temperature over 39")
+    
+is_raining = True
+if not is_raining:
+    print("Condition met: not raining")
+
+
+    
+is_member = True
+has_coupon = False
+if is_member or has_coupon :
+    print("condition met: is member or has coupon")
+   
+    print(5 & 3)
+    print(5 | 3)
+    print(5 ^ 3)
+    print(5 << 1)
+    print(5 >> 1)
+    
+number = 10
+binary_representation = bin(number)
+print("binary_representation:", binary_representation)
+
+    
+binary_value = "1010"
+decimal = int(binary_value, 2)
+print("Converted back to decimal:", decimal)
+
+                          
+
+square = lambda x: x ** 2
+
+sum_two = lambda a, b: a + b
+
+is_even = lambda n: n % 2 == 0
+
+print("Square of 4:", square(4))
+print("Sum of 3 and 5:", sum_two(3, 5))
+print("Is 8 even?:", is_even(8))
+
+people = [("Alice", 25), ("Bob", 19), ("Eve", 30)]
+sorted_people = sorted(people, key=lambda x: x[1])
+print(sorted_people)
+
+calculate = 5+3*2**2/2
+print("Result of the expression:", calculate)
+2 ** 2 == 4
+3 * 4 == 12
+12 / 2 == 6
+5 + 6 == 11
+
+# Create two numbers
+a = 10
+b = 3
+
+# Print the results of the arithmetic operations
+
+# Addition (+)
+print(f"a + b = {a + b}")
+
+# Subtraction (-)
+print(f"a - b = {a - b}")
+
+# Multiplication (*)
+print(f"a * b = {a * b}")
+
+# Division (/) - produces a float
+print(f"a / b = {a / b}")
+
+# Floor Division (//) - produces an integer (discards the fractional part)
+print(f"a // b = {a // b}")
+
+# Modulo (%) - returns the remainder of the division
+print(f"a % b = {a % b}")
+
+# Exponentiation (**) - power
+print(f"a ** b = {a ** b}")
+
+weight_kg = 65
+hight_m = 1.60
+bmi = weight_kg / (hight_m ** 2)
+print("BMI:", bmi)
+
+# Start with an initial number
+number = 10  # You can change this starting number as needed
+print(f"Initial number: {number}")
+
+# Increase number by 10
+number += 10
+print(f"After increasing by 10: {number}")
+
+# Multiply by 3
+number *= 3
+print(f"After multiplying by 3: {number}")
+
+
+number -= 5
+print(f"After subtracting 5: {number}")
+# Divide by 2
+number /= 2
+print(f"Final result: {number}")
+
+a = 5
+b = 10
+
+
+a = a + b
+b = a - b
+a = a - b
+
+print("a =", a)
+print("b =", b)
+
+x = 15
+y = 4
+print("x // y =", x // y)
+print("x % y =", x % y)
+print("(x + y) * (x - y) =", (x + y) * (x - y))
+
+# TASK 13 – Compute average of three variables
+a = 10
+b = 20
+c = 30
+average = (a + b + c) / 3
+print("Average:", average)
+
+# TASK 14 – Simulate checkout
+price_a = 4.99
+price_b = 7.49
+tax = 0.12  # 12% tax
+subtotal = price_a + price_b
+total = subtotal * (1 + tax)
+print("Total price with tax:", total)
+
+P = 1000    # Principal amount
+r = 0.05    # Interest rate (5%)
+t = 3    
+A = P * (1 + r) ** t
+print("Compound interest total amount:", A)
+
+# Convert string "123" to integer
+num_int = int("123")
+print("String '123' to int:", num_int)
+
+# Convert string "45.9" to float
+num_float = float("45.9")
+print("String '45.9' to float:", num_float)
+
+# Convert integer 100 to string
+num_str = str(100)
+print("Integer 100 to string:", num_str)
+
+num = 4.456
+
+# Round to nearest integer
+print("Nearest integer:", round(num))
+
+# Round to 1 decimal
+print("1 decimal:", round(num, 1))
+
+# Round to 2 decimals
+print("2 decimals:", round(num, 2))
+
+# Variables
+name = "Alice"
+age = 20
+score = 87.456
+bonus = 5
+
+# Lambda to double the score
+double_score = (lambda x: x*2)(score)
+
+# Conditional: grade pass/fail
+grade_status = "Pass" if score >= 50 else "Fail"
+
+# Total score with bonus
+total_score = score + bonus
+
+# Rounded score
+rounded_score = round(total_score, 2)
+
+# Summary
+print(f"--- Student Summary ---")
+print(f"Name: {name}")
+print(f"Age: {age}")
+print(f"Original Score: {score}")
+print(f"Doubled Score (Lambda): {double_score}")
+print(f"Total Score with Bonus: {rounded_score}")
+print(f"Status: {grade_status}")
+
+
+
+
+
